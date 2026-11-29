@@ -1,0 +1,102 @@
+batch,filename,class_3,class_4,annotations,status,existing_split
+batch2,b2_20250216_164541.jpg,2.0,0.0,2.0,added_to_train,
+batch2,b2_20250219_164754.jpg,2.0,0.0,2.0,added_to_train,
+batch2,b2_20250219_164823.jpg,0.0,1.0,1.0,added_to_train,
+batch2,b2_20250219_165042.jpg,2.0,0.0,2.0,added_to_train,
+batch2,b2_20250219_165056.jpg,2.0,0.0,2.0,added_to_train,
+batch2,b2_20250219_165100.jpg,2.0,0.0,2.0,added_to_train,
+batch2,b2_20250219_170253.jpg,4.0,0.0,4.0,added_to_train,
+batch2,b2_20250219_170258.jpg,4.0,0.0,4.0,added_to_train,
+batch2,b2_20250219_170545.jpg,0.0,3.0,3.0,added_to_train,
+batch2,b2_20250219_170603.jpg,0.0,1.0,1.0,added_to_train,
+batch2,b2_20250223_143815.jpg,0.0,3.0,3.0,added_to_train,
+batch2,b2_20250223_143847.jpg,0.0,2.0,2.0,added_to_train,
+batch2,b2_20250223_144019.jpg,3.0,0.0,3.0,added_to_train,
+batch2,b2_20250223_144025.jpg,1.0,0.0,1.0,added_to_train,
+batch2,b2_20250223_144041.jpg,9.0,0.0,9.0,added_to_train,
+batch2,b2_20250223_144121.jpg,6.0,0.0,6.0,added_to_train,
+batch2,b2_20250223_144234.jpg,2.0,0.0,2.0,added_to_train,
+batch2,b2_20250223_144242.jpg,5.0,0.0,5.0,added_to_train,
+batch2,b2_20250223_144310.jpg,5.0,0.0,5.0,added_to_train,
+batch2,b2_vlcsnap-00045.jpg,2.0,0.0,2.0,added_to_train,
+batch2,b2_vlcsnap-00063.jpg,2.0,0.0,2.0,added_to_train,
+batch2,b2_vlcsnap-00113.jpg,1.0,0.0,1.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-18-17h01m16s802.jpg,1.0,0.0,1.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-18-17h01m30s056.jpg,1.0,0.0,1.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-18-18h33m45s570.jpg,1.0,0.0,1.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-18-18h47m07s604.jpg,1.0,0.0,1.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-18-23h25m44s561.jpg,2.0,0.0,2.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-18-23h28m43s566.jpg,2.0,0.0,2.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-19-13h55m56s975.jpg,1.0,0.0,1.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-19-13h56m00s948.jpg,1.0,0.0,1.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-19-14h01m30s033.jpg,1.0,0.0,1.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-19-14h12m00s934.jpg,1.0,0.0,1.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-19-14h13m31s429.jpg,2.0,0.0,2.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-19-14h13m37s774.jpg,4.0,0.0,4.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-19-14h14m46s982.jpg,3.0,0.0,3.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-19-14h15m01s088.jpg,3.0,0.0,3.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-19-14h16m35s287.jpg,2.0,0.0,2.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-19-14h17m47s029.jpg,4.0,0.0,4.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-19-14h18m22s350.jpg,1.0,0.0,1.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-19-14h19m11s006.jpg,2.0,0.0,2.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-19-14h21m06s191.jpg,2.0,0.0,2.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-19-14h21m07s603.jpg,1.0,0.0,1.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-19-14h22m32s888.jpg,1.0,0.0,1.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-19-14h44m01s613.jpg,1.0,0.0,1.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-19-14h44m02s669.jpg,1.0,0.0,1.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-19-14h44m07s468.jpg,2.0,0.0,2.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-19-14h51m08s696.jpg,1.0,0.0,1.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-19-14h51m45s396.jpg,1.0,0.0,1.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-19-15h03m11s775.jpg,1.0,0.0,1.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-19-15h10m24s357.jpg,1.0,0.0,1.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-19-16h24m21s332.jpg,4.0,0.0,4.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-19-17h04m49s140.jpg,3.0,0.0,3.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-19-17h08m40s964.jpg,1.0,0.0,1.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-19-17h08m59s876.jpg,3.0,0.0,3.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-26-20h34m28s085.jpg,1.0,0.0,1.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-26-20h34m38s606.jpg,1.0,0.0,1.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-26-20h34m52s238.jpg,1.0,0.0,1.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-26-20h39m09s118.jpg,1.0,0.0,1.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-26-20h40m31s746.jpg,2.0,0.0,2.0,added_to_train,
+batch2,b2_vlcsnap-2025-02-26-20h40m33s122.jpg,1.0,0.0,1.0,added_to_train,
+batch2,b2_vlcsnap_2025-03-16-15h29m54s028.jpg,2.0,0.0,2.0,added_to_train,
+,v2add_20250219_164829.jpg,,,,Already present; skipped,train
+,v2add_20250219_164912.jpg,,,,Already present; skipped,train
+,v2add_20250219_165333.jpg,,,,Already present; skipped,train
+,v2add_20250219_165344.jpg,,,,Already present; skipped,train
+,v2add_20250219_165351.jpg,,,,Already present; skipped,train
+,v2add_20250219_165403.jpg,,,,Already present; skipped,train
+,v2add_20250219_165424.jpg,,,,Already present; skipped,train
+,v2add_20250219_165709.jpg,,,,Already present; skipped,train
+,v2add_20250219_170509.jpg,,,,Already present; skipped,train
+,v2add_20250219_170541.jpg,,,,Already present; skipped,train
+,v2add_20250219_170613.jpg,,,,Already present; skipped,train
+,v2add_20250223_104743.jpg,,,,Already present; skipped,train
+,v2add_20250223_104750.jpg,,,,Already present; skipped,train
+,v2add_20250223_143826.jpg,,,,Already present; skipped,train
+,v2add_20250223_143908.jpg,,,,Already present; skipped,train
+,v2add_20250223_143943.jpg,,,,Already present; skipped,train
+,v2add_20250223_144138.jpg,,,,Already present; skipped,train
+,v2add_20250223_144304.jpg,,,,Already present; skipped,train
+,v2add_vlcsnap-00017.jpg,,,,Already present; skipped,train
+,v2add_vlcsnap-00074.jpg,,,,Already present; skipped,train
+,v2add_vlcsnap-00076.jpg,,,,Already present; skipped,train
+,v2add_vlcsnap-00173.jpg,,,,Already present; skipped,train
+,v2add_vlcsnap-2025-02-18-17h02m25s053.jpg,,,,Already present; skipped,train
+,v2add_vlcsnap-2025-02-18-18h32m41s732.jpg,,,,Already present; skipped,train
+,v2add_vlcsnap-2025-02-18-23h18m26s133.jpg,,,,Already present; skipped,train
+,v2add_vlcsnap-2025-02-18-23h18m28s528.jpg,,,,Already present; skipped,train
+,v2add_vlcsnap-2025-02-18-23h18m34s130.jpg,,,,Already present; skipped,train
+,v2add_vlcsnap-2025-02-18-23h18m48s132.jpg,,,,Already present; skipped,train
+,v2add_vlcsnap-2025-02-18-23h28m21s081.jpg,,,,Already present; skipped,train
+,v2add_vlcsnap-2025-02-19-14h14m59s902.jpg,,,,Already present; skipped,train
+,v2add_vlcsnap-2025-02-19-14h22m05s489.jpg,,,,Already present; skipped,train
+,v2add_vlcsnap-2025-02-19-14h22m14s561.jpg,,,,Already present; skipped,train
+,v2add_vlcsnap-2025-02-19-14h29m42s669.jpg,,,,Already present; skipped,train
+,v2add_vlcsnap-2025-02-19-14h52m20s419.jpg,,,,Already present; skipped,train
+,v2add_vlcsnap-2025-02-19-15h03m10s511.jpg,,,,Already present; skipped,train
+,v2add_vlcsnap-2025-02-19-15h06m55s463.jpg,,,,Already present; skipped,train
+,v2add_vlcsnap-2025-02-19-15h06m56s689.jpg,,,,Already present; skipped,train
+,v2add_vlcsnap-2025-02-19-17h04m47s362.jpg,,,,Already present; skipped,train
+,v2add_vlcsnap-2025-02-19-17h05m08s806.jpg,,,,Already present; skipped,train
+,v2add_vlcsnap-2025-02-26-20h37m51s079.jpg,,,,Already present; skipped,train
